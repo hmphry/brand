@@ -88,5 +88,8 @@
   },
   "volta": {
     "node": "22.19.0"
+  },
+  "dependencies": {
+    "highlight.js": "^11.13.0"
   }
 }

@@ -3,6 +3,7 @@ export const ICONS = {
   ABOUT: 'about',
   ARTICLES: 'articles',
   BOOKMARK: 'bookmark',
+  CHECK: 'check',
   CONTACT: 'contact',
   COPY: 'copy',
   ESSAYS: 'essays',
