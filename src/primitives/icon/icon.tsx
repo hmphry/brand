@@ -1,6 +1,7 @@
 import {
   Article,
   Bookmark,
+  Check,
   Copy,
   Factory,
   Heart,
@@ -17,6 +18,7 @@ const registry: Record<IconName, ComponentType<SVGProps<SVGSVGElement>>> = {
   about: UserRectangle,
   articles: Article,
   bookmark: Bookmark,
+  check: Check,
   contact: Phone,
   copy: Copy,
   essays: NotePencil,

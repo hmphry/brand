@@ -1,6 +1,7 @@
 import {
   Article,
   Bookmark,
+  Check,
   Copy,
   Factory,
   Heart,
@@ -21,6 +22,7 @@ const icons: { name: string; Icon: IconComponent }[] = [
   { name: 'About', Icon: UserRectangle },
   { name: 'Articles', Icon: Article },
   { name: 'Bookmark', Icon: Bookmark },
+  { name: 'Check', Icon: Check },
   { name: 'Contact', Icon: Phone },
   { name: 'Copy', Icon: Copy },
   { name: 'Essays', Icon: NotePencil },
