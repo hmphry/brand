@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.0](https://github.com/hmphry/brand/compare/brand-v1.4.0...brand-v1.5.0) (2026-12-31)
+
+
+### Features
+
+* **code-block:** add Soft Sigil CodeBlock primitive ([#15](https://github.com/hmphry/brand/issues/15)) ([79385e4](https://github.com/hmphry/brand/commit/79385e4af3da963dc613d4665aa1e354752ebc3a))
+
 ## [1.4.0](https://github.com/hmphry/brand/compare/brand-v1.3.0...brand-v1.4.0) (2026-11-18)
 
 
